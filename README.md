@@ -7,6 +7,22 @@ The original nodeunblocker.com is gone, but it's now easier than ever to deploy 
 [![Deploy to AWS](https://oneclick.amplifyapp.com/button.svg)](https://console.aws.amazon.com/amplify/home#/deploy?repo=https://github.com/nfriedly/nodeunblocker.com)
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fnfriedly%2Fnodeunblocker.com)
 
+### Sponsors
+
+[![Byteful](.github/sponsors/byteful/node-unblocker_Byteful_Wide.png)](https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=node_unblocker_github_sponsorship)
+
+[Byteful](https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=node_unblocker_github_sponsorship) supplies ethical residential, mobile, ISP, and datacenter proxies, plus scraping and AI automation tools. Use code `NODEUNBLOCKER10`: 10% off residential proxies.
+
+## Now with YouTube support (sort of)
+
+I went ahead and activated the [youtube example](https://github.com/nfriedly/node-unblocker/blob/master/examples/youtube/youtube.js), it replaces youtube.com video pages with a custom page that just streams the video (but actually works). 
+
+To disable it just add `//` to the beginning of [this line of code in app.js](https://github.com/nfriedly/nodeunblocker.com/blob/29342cd97fc687f115c65e3e17c9be755b5beaf9/app.js#L59) like so:
+
+```js
+//        youtube.processRequest
+```
+
 ## Running the website on your computer
 
 1. Install [node.js](http://nodejs.org/)
